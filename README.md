@@ -1,5 +1,7 @@
 # Book Store: CrudRepository vs JpaRepository
 
+<p align="center"><strong>🧪 Local Project — no public demo currently configured</strong> &nbsp;•&nbsp; <a href="https://github.com/shreyaa-hash/adv-java-project"><strong>💻 Source Code</strong></a></p>
+
 A small bookstore inventory web app built for an Advanced Java project. It performs the same book-management tasks through two Spring Data repository interfaces so their capabilities can be demonstrated side by side.
 
 ## What the project does
@@ -134,5 +136,4 @@ For the demonstration, add a book in the CrudRepository tab, switch to JpaReposi
 - MySQL is the default database; H2 is available by activating the `h2` profile.
 - `spring.jpa.hibernate.ddl-auto=update` is convenient for a learning demo. Production applications generally manage schema changes with database migrations.
 - This is an educational CRUD example; it does not include login, order processing, or payment features.
-#   a d v - j a v a - p r o j e c t  
- 
+# adv-java-project
